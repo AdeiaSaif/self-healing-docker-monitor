@@ -1,32 +1,32 @@
-# 🚀 Self-Healing Docker Monitor & AI Diagnostic System
+# Self-Healing Docker Monitor & AI Diagnostic System
 
 ![N8N Workflow](Screenshot%20From%202026-07-26%2000-23-26.png)
 
 A sophisticated, production-ready N8N workflow that provides intelligent, automated monitoring and self-healing capabilities for Docker containers. Leverages AI-powered diagnostics (Mistral) to analyze container failures and automatically initiate recovery procedures with comprehensive Discord notifications.
 
-## 🏆 Enterprise-Grade Features
+## Enterprise-Grade Features
 
-### 🔄 Automated Container Health Monitoring
+### Automated Container Health Monitoring
 - **Continuous Monitoring**: Real-time container status checks every minute
 - **Intelligent Filtering**: Smart detection of stopped, crashed, or unhealthy containers
 - **Multi-Container Support**: Monitors entire Docker environments simultaneously
 
-### 🧠 AI-Powered Diagnostics & Analysis  
+### AI-Powered Diagnostics & Analysis  
 - **Mistral AI Integration**: Advanced natural language processing for log analysis
 - **Root Cause Analysis**: Intelligent identification of failure patterns and causes
 - **Actionable Insights**: Clear, concise diagnostic summaries for operations teams
 
-### ⚡ Automated Recovery System
+### Automated Recovery System
 - **Instant Restart**: Automatic container restart via Portainer API integration
 - **Smart Recovery Logic**: Conditional restart based on AI diagnostic recommendations
 - **Audit Trail**: Complete logging of all recovery actions and outcomes
 
-### 📊 Real-Time Alerting & Reporting
+### Real-Time Alerting & Reporting
 - **Discord Integration**: Instant notifications with rich formatting and emojis
 - **Comprehensive Incident Reports**: Detailed incident summaries with AI analysis
 - **Operational Visibility**: Complete transparency into system health and actions
 
-## 🛠️ Technical Architecture
+## Technical Architecture
 
 ```
 ┌─────────────────┐    ┌─────────────────────┐    ┌─────────────────────┐
@@ -53,32 +53,32 @@ A sophisticated, production-ready N8N workflow that provides intelligent, automa
                                                 └─────────────────────┘
 ```
 
-## 📋 Prerequisites
+## Prerequisites
 
-### 🏗️ Infrastructure Requirements
+### Infrastructure Requirements
 - **N8N Instance** (v1.0+): Workflow automation platform
 - **Portainer** (v2.0+): Docker management interface  
 - **Docker Environment**: Production-ready container orchestration
 - **Network Connectivity**: Secure API communication between services
 
-### 🔐 API & Service Integrations
+### API & Service Integrations
 - **Mistral Cloud API**: AI-powered diagnostic capabilities
 - **Discord Webhook**: Real-time alerting and notifications
 - **Portainer API**: Container management and orchestration
 
-### 🛡️ Security Requirements
+### Security Requirements
 - **API Authentication**: Secure token-based authentication
 - **Network Security**: TLS/SSL encryption for all API communications
 - **Access Control**: Principle of least privilege for API permissions
 
 ## Features
 
-✅ **Automated Monitoring** - Checks container status every minute  
-✅ **Intelligent Diagnostics** - AI-powered analysis of container logs using Mistral  
-✅ **Auto-Restart** - Automatically restarts failed containers via Portainer  
-✅ **Real-time Alerts** - Discord notifications with incident details and AI summaries  
+**Automated Monitoring** - Checks container status every minute  
+**Intelligent Diagnostics** - AI-powered analysis of container logs using Mistral  
+**Auto-Restart** - Automatically restarts failed containers via Portainer  
+**Real-time Alerts** - Discord notifications with incident details and AI summaries  
 
-## 🚀 Quick Start Deployment
+## Quick Start Deployment
 
 ### 1️⃣ Repository Setup
 ```bash
@@ -90,15 +90,15 @@ cd self-healing-docker-monitor
 cat Self-Healing\ Docker\ Monitor\ \&\ AI\ Diagnostic\ System.json
 ```
 
-### 2️⃣ N8N Import & Configuration
+### N8N Import & Configuration
 1. **Import Workflow**: Load the JSON file into your N8N instance
 2. **Configure Credentials**: Set up all required API connections (see below)
 3. **Validate Connections**: Test each integration endpoint
 4. **Activate Workflow**: Enable the automated monitoring system
 
-### 3️⃣ Credential Configuration
+### Credential Configuration
 
-#### 🔐 Portainer API Setup
+#### Portainer API Setup
 ```bash
 # Required permissions:
 # - Container read access
@@ -106,7 +106,7 @@ cat Self-Healing\ Docker\ Monitor\ \&\ AI\ Diagnostic\ System.json
 # - Log access permissions
 ```
 
-#### 🤖 Mistral AI Configuration
+#### Mistral AI Configuration
 ```bash
 # API Key Requirements:
 # - Valid Mistral Cloud account
@@ -114,7 +114,7 @@ cat Self-Healing\ Docker\ Monitor\ \&\ AI\ Diagnostic\ System.json
 # - Appropriate model access permissions
 ```
 
-#### 💬 Discord Webhook Setup
+#### Discord Webhook Setup
 ```bash
 # Channel requirements:
 # - Webhook creation permissions
@@ -122,7 +122,7 @@ cat Self-Healing\ Docker\ Monitor\ \&\ AI\ Diagnostic\ System.json
 # - Read/write permissions for bot
 ```
 
-## ⚙️ Production Configuration
+## Production Configuration
 
 ### Environment Variables (Recommended)
 ```bash
@@ -139,7 +139,7 @@ export MISTRAL_MODEL="mistral-large-latest"
 export DISCORD_WEBHOOK_URL="your_discord_webhook_url"
 ```
 
-### 🔧 Advanced Configuration Options
+### Advanced Configuration Options
 
 #### Monitoring Interval Adjustment
 ```javascript
@@ -169,7 +169,7 @@ const customConditions = item.json.Status.includes('unhealthy') ||
 return customConditions;
 ```
 
-## 🧪 Testing & Validation
+## Testing & Validation
 
 ### 1. Unit Testing
 ```bash
@@ -195,7 +195,7 @@ curl -H "Authorization: Bearer $MISTRAL_API_KEY" \
 - **API Rate Limits**: Verify compliance with Mistral and Portainer limits  
 - **Performance Metrics**: Monitor workflow execution time and resource usage
 
-## 📊 Monitoring & Metrics
+## Monitoring & Metrics
 
 ### Key Performance Indicators
 - **Container Uptime**: Percentage of time containers are healthy
@@ -209,7 +209,7 @@ curl -H "Authorization: Bearer $MISTRAL_API_KEY" \
 - **Discord Channel**: Real-time incident notifications and history
 - **Custom Metrics**: Business-specific monitoring requirements
 
-## 🔒 Security Best Practices
+## Security Best Practices
 
 ### API Security
 ```bash
@@ -236,7 +236,7 @@ curl -H "Authorization: Bearer $MISTRAL_API_KEY" \
 - **Audit Logging**: Comprehensive logging of all operations
 - **Regular Access Reviews**: Periodic permission audits
 
-## 🚨 Incident Response
+## Incident Response
 
 ### Failure Scenarios & Mitigations
 
@@ -261,7 +261,7 @@ curl -H "Authorization: Bearer $MISTRAL_API_KEY" \
 # Recovery: Message queue with retry mechanism
 ```
 
-## 📈 Performance Optimization
+## Performance Optimization
 
 ### Workflow Tuning
 ```javascript
@@ -285,7 +285,7 @@ for (let i = 0; i < stoppedContainers.length; i += BATCH_SIZE) {
 - **Concurrency Control**: Manage parallel container processing
 - **Error Handling**: Robust retry logic and circuit breakers
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions to enhance this self-healing Docker monitoring system!
 
@@ -302,34 +302,3 @@ We welcome contributions to enhance this self-healing Docker monitoring system!
 - Advanced diagnostic capabilities and pattern recognition
 - Performance optimizations for large-scale deployments
 - Additional container orchestration platform support
-
-## 📄 License
-
-MIT License - see LICENSE file for details.
-
-## 🆘 Support
-
-### Documentation
-- 📖 [Full Documentation](CREDENTIALS_SETUP.md) - Detailed credential setup guide
-- 🎥 [Video Tutorials]() - Step-by-step implementation videos
-- 💬 [Discord Community]() - Real-time support and discussion
-
-### Issue Reporting
-Please report bugs, feature requests, or security issues via GitHub Issues with:
-- Detailed description of the problem
-- Steps to reproduce
-- Expected vs actual behavior
-- Environment details and versions
-
-### Enterprise Support
-For production deployments and enterprise support, contact our team for:
-- Custom implementation services
-- Performance tuning and optimization  
-- Security audits and compliance consulting
-- 24/7 monitoring and support packages
-
----
-
-**⭐ If you find this project useful, please give it a star on GitHub!**
-
-*Built with ❤️ for the DevOps community*
