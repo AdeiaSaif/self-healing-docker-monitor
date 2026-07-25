@@ -1,6 +1,6 @@
 # Self-Healing Docker Monitor & AI Diagnostic System
 
-![N8N Workflow](Screenshot%20From%202026-07-26%2000-23-26.png)
+![N8N Workflow](flow.png)
 
 A sophisticated, production-ready N8N workflow that provides intelligent, automated monitoring and self-healing capabilities for Docker containers. Leverages AI-powered diagnostics (Mistral) to analyze container failures and automatically initiate recovery procedures with comprehensive Discord notifications.
 
